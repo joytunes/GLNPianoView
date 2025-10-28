@@ -1,4 +1,5 @@
 
+# Xcode
 build/
 *.pbxuser
 !default.pbxuser
@@ -13,5 +14,9 @@ xcuserdata
 *.moved-aside
 DerivedData
 *.xcuserstate
-Example/Pods
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
 
